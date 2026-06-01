@@ -1,0 +1,13 @@
+name: axiom-official/csharp-importer
+version: 0.1.0
+language: csharp
+nodes:
+    - name: Importer
+      input: NoopInput
+      output: ImporterResult
+imports:
+    - package: axiom-official/csharp-noop
+      version: 0.1.0
+      messages:
+        - NoopInput
+        - NoopOutput
